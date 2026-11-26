@@ -1,1 +1,46 @@
-<p>header works!</p>
+<header class="header">
+  <div class="header__container">
+
+    <a class="header__brand" routerLink="/">
+      <span class="header__logo">CLASSIC MOTOR</span>
+      <span class="header__subtitle">
+        HISTORIC AUTOMOBILE CLUB
+      </span>
+    </a>
+
+    <div class="header__divider"></div>
+
+    <nav class="header__nav" aria-label="Navegación principal">
+      <a routerLink="/inicio"
+        routerLinkActive="header__link--active"
+        [routerLinkActiveOptions]="{ exact: true }">
+        Inicio
+      </a>
+
+      <a routerLink="/catalogo"
+        routerLinkActive="header__link--active">
+        Catálogo
+      </a>
+
+      <a routerLink="/itinerario"
+        routerLinkActive="header__link--active">
+        Itinerario
+      </a>
+
+      <a routerLink="/inscripcion"
+        routerLinkActive="header__link--active">
+        Inscripción
+      </a>
+
+      <a routerLink="/guia-estilo"
+        routerLinkActive="header__link--active">
+        Guía de estilo
+      </a>
+    </nav>
+
+    <a class="header__button" routerLink="/inscripcion">
+      Inscribirse
+    </a>
+
+  </div>
+</header>

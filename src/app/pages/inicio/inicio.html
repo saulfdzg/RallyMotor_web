@@ -1,1 +1,214 @@
-<p>inicio works!</p>
+<section class="home">
+
+  <!-- HERO PRINCIPAL -->
+  <section class="hero">
+
+    <img
+      class="hero__image"
+      src="images/hero-classic-car.jpg"
+      alt="Automóvil clásico circulando por una carretera entre montañas">
+
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+
+      <span class="hero__label">
+        I RALLY & CONCENTRACIÓN HISTÓRICA
+      </span>
+
+      <h1 class="hero__title">
+        LA HISTORIA VUELVE
+        <br>
+        A PONERSE EN MARCHA.
+      </h1>
+
+      <p class="hero__description">
+        Una celebración del automóvil clásico,
+        <br>
+        su historia y la pasión por la carretera.
+      </p>
+
+      <div class="hero__actions">
+        <a class="hero__button hero__button--primary" routerLink="/itinerario">
+          DESCUBRIR EL RALLY <span aria-hidden="true">→</span>
+        </a>
+
+        <a class="hero__button hero__button--secondary" routerLink="/inscripcion">
+          INSCRIBIRSE
+        </a>
+      </div>
+
+      <div class="hero__pagination">
+        <span>01 / 05</span>
+        <span class="hero__pagination-line"></span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- INTRODUCCIÓN -->
+  <section class="introduction">
+
+    <h2 class="introduction__title">
+      MUCHO MÁS
+      <br>
+      QUE AUTOMÓVILES.
+    </h2>
+
+    <div class="introduction__divider"></div>
+
+    <p class="introduction__text">
+      Classic Motor nace para reunir a los apasionados del automóvil
+      clásico en una jornada donde la elegancia, la tradición y la
+      pasión por la carretera son los verdaderos protagonistas.
+    </p>
+
+  </section>
+
+
+  <!-- VEHÍCULOS DESTACADOS -->
+  <section class="featured">
+
+    <div class="featured__separator">
+      <span>UNA PASIÓN SOBRE RUEDAS</span>
+    </div>
+
+    <h2 class="featured__title">
+      VEHÍCULOS DESTACADOS
+    </h2>
+
+    <div class="featured__grid">
+
+      <!-- Porsche -->
+      <article class="vehicle-card">
+
+        <img
+          class="vehicle-card__image"
+          src="images/porsche-911.jpg"
+          alt="Porsche 911 clásico de 1965">
+
+        <div class="vehicle-card__content">
+          <h3 class="vehicle-card__name">PORSCHE 911</h3>
+          <p class="vehicle-card__details">1965 · DEPORTIVO</p>
+          <span class="vehicle-card__line"></span>
+        </div>
+
+      </article>
+
+      <!-- Jaguar -->
+      <article class="vehicle-card">
+
+        <img
+          class="vehicle-card__image"
+          src="images/jaguar-e-type.jpg"
+          alt="Jaguar E-Type clásico de 1961">
+
+        <div class="vehicle-card__content">
+          <h3 class="vehicle-card__name">JAGUAR E-TYPE</h3>
+          <p class="vehicle-card__details">1961 · GRAN TURISMO</p>
+          <span class="vehicle-card__line"></span>
+        </div>
+
+      </article>
+
+      <!-- Mercedes -->
+      <article class="vehicle-card">
+
+        <img
+          class="vehicle-card__image"
+          src="images/mercedes-190-sl.jpg"
+          alt="Mercedes 190 SL clásico de 1958">
+
+        <div class="vehicle-card__content">
+          <h3 class="vehicle-card__name">MERCEDES 190 SL</h3>
+          <p class="vehicle-card__details">1958 · ROADSTER</p>
+          <span class="vehicle-card__line"></span>
+        </div>
+
+      </article>
+
+    </div>
+
+    <div class="featured__more">
+      <a routerLink="/vehiculos">
+        DESCUBRIR TODOS LOS VEHÍCULOS →
+      </a>
+    </div>
+
+  </section>
+
+
+  <!-- UBICACIÓN Y RECORRIDO -->
+  <section class="location">
+
+    <div class="location__information">
+
+      <span class="location__eyebrow">
+        03 — EL RECORRIDO
+      </span>
+
+      <h2 class="location__title">
+        NOS VEMOS EN LA CARRETERA.
+      </h2>
+
+      <p class="location__description">
+        Descubre el punto de encuentro y el recorrido previsto
+        para esta primera edición.
+      </p>
+
+    </div>
+
+    <div class="location__meeting">
+
+      <span class="location__icon" aria-hidden="true">●</span>
+
+      <div class="location__meeting-text">
+        <h3>Punto de encuentro</h3>
+        <p>Ubicación pendiente de confirmación.</p>
+      </div>
+
+    </div>
+
+    <div class="location__map">
+      <img
+        src="images/mapa-rally.jpg"
+        alt="Mapa ilustrativo del recorrido del rally">
+
+      <span class="location__map-label">
+        RECORRIDO PENDIENTE DE CONFIRMACIÓN
+      </span>
+    </div>
+
+    <a class="location__link" routerLink="/itinerario">
+      CONSULTAR ITINERARIO →
+    </a>
+
+  </section>
+
+
+  <!-- INSCRIPCIÓN -->
+  <section class="home-cta">
+
+    <span class="home-cta__eyebrow">
+      CLASSIC MOTOR CLUB
+    </span>
+
+    <h2 class="home-cta__title">
+      LA HISTORIA TAMBIÉN
+      <br>
+      SE CONDUCE.
+    </h2>
+
+    <p class="home-cta__description">
+      Forma parte de esta primera edición y comparte
+      tu pasión por los automóviles históricos.
+    </p>
+
+    <a class="home-cta__button" routerLink="/inscripcion">
+      QUIERO PARTICIPAR →
+    </a>
+
+  </section>
+
+</section>

@@ -1,0 +1,587 @@
+
+:host {
+  display: block;
+  width: 100%;
+}
+
+.home {
+  width: 100%;
+  overflow: hidden;
+  background-color: #F3EBDD;
+  color: #302B25;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  background-color: #302B25;
+  overflow: hidden;
+
+  &__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(30, 27, 21, 0.88) 0%,
+      rgba(30, 27, 21, 0.58) 48%,
+      rgba(30, 27, 21, 0.08) 100%
+    );
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 65px 25px 35px;
+    box-sizing: border-box;
+    color: #FFFFFF;
+  }
+
+  &__label {
+    display: inline-block;
+    padding: 9px 12px;
+    background-color: #59664A;
+    font-family: Georgia, serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  &__title {
+    max-width: 720px;
+    margin: 18px 0 10px;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 6vw, 58px);
+    font-weight: normal;
+    line-height: 1.02;
+  }
+
+  &__description {
+    margin: 15px 0 22px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 45px;
+    padding: 0 18px;
+    box-sizing: border-box;
+    border: 1px solid #F3EBDD;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+
+    &--primary {
+      background-color: #59664A;
+      border-color: #59664A;
+    }
+
+    &--primary:hover {
+      background-color: #414C35;
+    }
+
+    &--secondary {
+      background-color: rgba(48, 43, 37, 0.35);
+    }
+
+    &--secondary:hover {
+      background-color: #BC6944;
+      border-color: #BC6944;
+    }
+  }
+
+  &__pagination {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  &__pagination-line {
+    width: 150px;
+    height: 1px;
+    background-color: rgba(243, 235, 221, 0.7);
+  }
+}
+
+
+/* INTRODUCCIÓN */
+
+.introduction {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 35px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__title {
+    margin: 0;
+    color: #59664A;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: normal;
+    line-height: 1.05;
+  }
+
+  &__divider {
+    width: 1px;
+    min-height: 55px;
+    background-color: #BC6944;
+  }
+
+  &__text {
+    max-width: 600px;
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+}
+
+
+/* VEHÍCULOS DESTACADOS */
+
+.featured {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 10px 25px 40px;
+
+  &__separator {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #BC6944;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-align: center;
+
+    &::before,
+    &::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background-color: #BC6944;
+    }
+  }
+
+  &__title {
+    margin: 12px 0 22px;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    text-align: center;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  &__more {
+    margin-top: 25px;
+    text-align: center;
+
+    a {
+      color: #59664A;
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #BC6944;
+    }
+  }
+}
+
+.vehicle-card {
+  min-width: 0;
+  padding: 7px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-sizing: border-box;
+  border: 1px solid #D6C5A5;
+  background-color: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 2px 5px rgba(48, 43, 37, 0.08);
+
+  &__image {
+    width: 48%;
+    height: 120px;
+    object-fit: cover;
+  }
+
+  &__content {
+    min-width: 0;
+    padding: 8px 5px;
+  }
+
+  &__name {
+    margin: 0 0 6px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+  }
+
+  &__details {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  &__line {
+    display: block;
+    width: 65px;
+    height: 1px;
+    margin-top: 17px;
+    background-color: #BC6944;
+  }
+}
+
+
+/* UBICACIÓN */
+
+.location {
+  position: relative;
+  max-width: 1440px;
+  margin: 10px auto 45px;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  box-sizing: border-box;
+  border: 1px solid #D6C5A5;
+  background-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 2px 6px rgba(48, 43, 37, 0.08);
+
+  &__eyebrow {
+    color: #BC6944;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: bold;
+  }
+
+  &__title {
+    margin: 8px 0;
+    color: #59664A;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    line-height: 1.15;
+  }
+
+  &__description {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  &__meeting {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-top: 1px solid #D6C5A5;
+    border-bottom: 1px solid #D6C5A5;
+  }
+
+  &__icon {
+    color: #59664A;
+    font-size: 30px;
+  }
+
+  &__meeting-text h3 {
+    margin: 0 0 5px;
+    color: #59664A;
+    font-family: Georgia, serif;
+    font-size: 17px;
+  }
+
+  &__meeting-text p {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 12px;
+  }
+
+  &__map {
+    position: relative;
+    min-height: 190px;
+    overflow: hidden;
+    background-color: #DEDCC7;
+
+    img {
+      width: 100%;
+      height: 100%;
+      min-height: 190px;
+      display: block;
+      object-fit: cover;
+    }
+  }
+
+  &__map-label {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 7px 9px;
+    background-color: rgba(243, 235, 221, 0.9);
+    color: #59664A;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  &__link {
+    color: #BC6944;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+  }
+
+  &__link:hover {
+    color: #59664A;
+  }
+}
+
+
+/* LLAMADA A LA INSCRIPCIÓN */
+
+.home-cta {
+  padding: 55px 25px;
+  background-color: #59664A;
+  color: #F3EBDD;
+  text-align: center;
+
+  &__eyebrow {
+    color: #D6C5A5;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  &__title {
+    margin: 15px 0;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    line-height: 1.15;
+  }
+
+  &__description {
+    max-width: 500px;
+    margin: 0 auto 25px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  &__button {
+    display: inline-block;
+    padding: 14px 22px;
+    background-color: #BC6944;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+  }
+
+  &__button:hover {
+    background-color: #965035;
+  }
+}
+
+
+/* ACCESIBILIDAD */
+
+.home a:focus-visible {
+  outline: 3px solid #BC6944;
+  outline-offset: 4px;
+}
+
+
+/* MÓVIL: 375px */
+
+@media (min-width: 375px) {
+  .hero {
+    min-height: 550px;
+  }
+
+  .vehicle-card__image {
+    height: 140px;
+  }
+}
+
+
+/* TABLET: 768px */
+
+@media (min-width: 768px) {
+  .hero {
+    min-height: 480px;
+
+    &__content {
+      padding: 70px 45px 35px;
+    }
+
+    &__title {
+      font-size: 55px;
+    }
+  }
+
+  .introduction {
+    padding: 35px 45px;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+
+    &__title {
+      min-width: 250px;
+      font-size: 34px;
+    }
+
+    &__divider {
+      align-self: stretch;
+    }
+  }
+
+  .featured {
+    padding-right: 45px;
+    padding-left: 45px;
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .vehicle-card__image {
+    height: 130px;
+  }
+
+  .location {
+    margin-right: 25px;
+    margin-left: 25px;
+    grid-template-columns: 1fr 1fr;
+
+    &__map {
+      grid-column: 1 / -1;
+      min-height: 250px;
+    }
+  }
+}
+
+
+/* ESCRITORIO: 1440px */
+
+@media (min-width: 1440px) {
+  .hero {
+    min-height: 480px;
+
+    &__content {
+      padding-right: 50px;
+      padding-left: 50px;
+    }
+
+    &__title {
+      font-size: 58px;
+    }
+  }
+
+  .introduction {
+    padding: 30px 50px;
+
+    &__title {
+      font-size: 35px;
+    }
+
+    &__text {
+      font-size: 17px;
+    }
+  }
+
+  .featured {
+    padding-right: 40px;
+    padding-left: 40px;
+
+    &__grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+  }
+
+  .vehicle-card {
+    gap: 20px;
+
+    &__image {
+      height: 135px;
+    }
+
+    &__name {
+      font-size: 18px;
+    }
+
+    &__details {
+      font-size: 11px;
+    }
+  }
+
+  .location {
+    margin-right: 25px;
+    margin-left: 25px;
+    grid-template-columns: 1.2fr 0.8fr 1fr;
+    align-items: center;
+    gap: 25px;
+
+    &__map {
+      grid-column: auto;
+      min-height: 180px;
+    }
+  }
+
+  .home-cta {
+    padding: 65px 25px;
+
+    &__title {
+      font-size: 42px;
+    }
+  }
+}
