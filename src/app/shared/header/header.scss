@@ -23,15 +23,15 @@
   &__logo {
     color: $color-olive;
     font-family: $font-title;
-    font-size: 24px;
+    font-size: 28px;
     font-weight: bold;
   }
 
   &__subtitle {
     color: $color-dark;
     font-family: $font-technical;
-    font-size: 9px;
-    letter-spacing: 2px;
+    font-size: 13px;
+    letter-spacing: 1px;
   }
 
   &__divider {
@@ -44,12 +44,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 22px;
+    gap: 50px;
 
     a {
-      color: $color-dark;
-      font-family: $font-body;
-      font-size: 13px;
+      color: $color-olive;
+      font-family: $font-title;
+      font-size: 16px;
       text-decoration: none;
       white-space: nowrap;
       transition: color 0.2s;
@@ -67,7 +67,7 @@
     color: $color-white;
     padding: 12px 18px;
     font-family: $font-body;
-    font-size: 12px;
+    font-size: 16px;
     text-decoration: none;
     white-space: nowrap;
     transition: background-color 0.2s;
