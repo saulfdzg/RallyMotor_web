@@ -115,17 +115,6 @@
     transform: scale(1.05);
   }
 
-  &__year {
-    position: absolute;
-    right: 12px;
-    bottom: 12px;
-    padding: 0.5rem 0.8rem;
-    background-color: #59664A;
-    color: #FFFFFF;
-    font-family: 'Roboto Mono', monospace;
-    font-size: 0.75rem;
-  }
-
   &__content {
     padding: 1.3rem;
   }
@@ -133,8 +122,9 @@
   &__category {
     color: #BC6944;
     font-family: 'Roboto Mono', monospace;
-    font-size: 0.65rem;
-    letter-spacing: 1.5px;
+    font-size: 0.80rem;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
   }
 
   &__title {
@@ -144,6 +134,7 @@
     font-family: 'Playfair Display', serif;
     font-size: 1.3rem;
     font-weight: 600;
+    // text-align: center;
   }
 
   &__divider {

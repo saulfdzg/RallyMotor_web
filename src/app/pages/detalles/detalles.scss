@@ -1,0 +1,240 @@
+
+.vehicle-detail {
+  background-color: #F3EBDD;
+  padding: 60px 8%;
+  min-height: 100vh;
+}
+
+.vehicle-detail__intro {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.vehicle-detail__eyebrow {
+  color: #BC6944;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.vehicle-detail__title {
+  color: #59664A;
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  margin: 18px 0;
+}
+
+.vehicle-detail__description {
+  color: #302B25;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.vehicle-detail__divider {
+  width: 60px;
+  height: 2px;
+  background-color: #BC6944;
+  margin: 25px auto;
+}
+
+.vehicle-detail__content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vehicle-detail__back {
+  display: inline-block;
+  color: #59664A;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  text-decoration: none;
+  margin-bottom: 30px;
+  transition: color 0.3s ease;
+}
+
+.vehicle-detail__back:hover {
+  color: #BC6944;
+}
+
+.vehicle-detail__layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.vehicle-detail__image-container {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #D6C5A5;
+  background-color: #FFFFFF;
+}
+
+.vehicle-detail__image {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.vehicle-detail__image-year {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background-color: #F3EBDD;
+  color: #59664A;
+  padding: 10px 15px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+}
+
+.vehicle-detail__information {
+  padding: 10px 0;
+}
+
+.vehicle-detail__category {
+  color: #BC6944;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.vehicle-detail__name {
+  color: #59664A;
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.vehicle-detail__information .vehicle-detail__divider {
+  margin: 20px 0;
+}
+
+.vehicle-detail__text {
+  color: #302B25;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.vehicle-detail__section-number {
+  display: block;
+  color: #BC6944;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.vehicle-detail__technical-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.vehicle-detail__data {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 15px;
+  background-color: #FFFFFF;
+  border: 1px solid #D6C5A5;
+}
+
+.vehicle-detail__label {
+  color: #BC6944;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.vehicle-detail__value {
+  color: #302B25;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.vehicle-detail__history {
+  margin-top: 70px;
+  padding: 35px;
+  background-color: #FFFFFF;
+  border: 1px solid #D6C5A5;
+}
+
+.vehicle-detail__history-title {
+  color: #59664A;
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.vehicle-detail__history-text {
+  color: #302B25;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .vehicle-detail {
+    padding: 45px 5%;
+  }
+
+  .vehicle-detail__layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .vehicle-detail__image {
+    height: 350px;
+  }
+
+  .vehicle-detail__title {
+    font-size: 34px;
+  }
+
+  .vehicle-detail__name {
+    font-size: 30px;
+  }
+
+  .vehicle-detail__history {
+    margin-top: 45px;
+  }
+}
+
+/* MÓVIL */
+@media (max-width: 375px) {
+  .vehicle-detail {
+    padding: 35px 5%;
+  }
+
+  .vehicle-detail__title {
+    font-size: 28px;
+  }
+
+  .vehicle-detail__description {
+    font-size: 12px;
+  }
+
+  .vehicle-detail__image {
+    height: 230px;
+  }
+
+  .vehicle-detail__name {
+    font-size: 26px;
+  }
+
+  .vehicle-detail__technical-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vehicle-detail__history {
+    padding: 20px;
+  }
+}

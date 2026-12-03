@@ -1,0 +1,131 @@
+
+<main class="vehicle-detail">
+
+  <section class="vehicle-detail__intro">
+    <span class="vehicle-detail__eyebrow">
+      CLASSIC MOTOR CLUB / COLECCIÓN
+    </span>
+
+    <h1 class="vehicle-detail__title">
+      FICHA DEL VEHÍCULO
+    </h1>
+
+    <p class="vehicle-detail__description">
+      Descubre todos los detalles de una de las joyas de nuestra colección.
+      Historia, diseño e ingeniería unidos en un mismo automóvil.
+    </p>
+
+    <div class="vehicle-detail__divider"></div>
+  </section>
+
+  
+  <section class="vehicle-detail__content">
+    
+    <a class="vehicle-detail__back" routerLink="/vehiculos">
+      ← Volver al catálogo
+    </a>
+    @if(vehiculo(); as v){
+    <div class="vehicle-detail__layout">
+      
+      <div class="vehicle-detail__image-container">
+        <img class="vehicle-detail__image"
+          src={{v.imagen}}
+          alt="{{v.marca}} {{v.modelo}} clásico de {{v.ano}}"
+        >
+
+        <span class="vehicle-detail__image-year">
+          
+        </span>
+      </div>
+
+      <div class="vehicle-detail__information">
+
+        <span class="vehicle-detail__category">
+          
+        </span>
+
+        <h2 class="vehicle-detail__name">
+          
+        </h2>
+
+        <div class="vehicle-detail__divider"></div>
+
+        <div class="vehicle-detail__technical">
+
+          <span class="vehicle-detail__section-number">
+          01/ FICHA TÉCNICA
+          </span>
+
+          <div class="vehicle-detail__technical-grid">
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">MARCA</span>
+              <span class="vehicle-detail__value">{{v.marca}}</span>
+            </div>
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">MODELO</span>
+              <span class="vehicle-detail__value">{{v.modelo}}</span>
+            </div>
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">AÑO</span>
+              <span class="vehicle-detail__value">{{v.ano}}</span>
+            </div>
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">POTENCIA</span>
+              <span class="vehicle-detail__value">{{v.potencia}} cv</span>
+            </div>
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">CATEGORÍA</span>
+              <span class="vehicle-detail__value">{{v.categoria}}</span>
+            </div>
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">CILINDRADA</span>
+              <span class="vehicle-detail__value">{{v.cilindrada}} cc</span>
+            </div>
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">VELOCIDAD MÁXIMA</span>
+              <span class="vehicle-detail__value">{{v.velocidad}} km/h</span>
+            </div>
+
+            <div class="vehicle-detail__data">
+              <span class="vehicle-detail__label">TRACCIÓN</span>
+              <span class="vehicle-detail__value">{{v.traccion}}</span>
+            </div>
+            
+            
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <section class="vehicle-detail__history">
+
+      <span class="vehicle-detail__section-number">
+        02 / HISTORIA
+      </span>
+
+      <h2 class="vehicle-detail__history-title">
+        Su historia
+      </h2>
+
+      <p class="vehicle-detail__history-text">
+        Aquí irá el historial del vehículo, incluyendo información
+        sobre su origen, evolución y aspectos destacados.
+      </p>
+
+    </section>
+  }  
+  @else{
+    <p>No existe ningun vehiculo con numero {{id()}}</p>
+  }
+  </section>
+
+
+</main>
