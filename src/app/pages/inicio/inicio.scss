@@ -317,19 +317,13 @@
   }
 
   &__map {
-    position: relative;
-    min-height: 190px;
+    width: 100%;
+    height: 420px;
+    max-width: 100%;
+    background-color: #E5D9C5;
+    border: 1px solid #D6C5A5;
+    border-radius: 3px;
     overflow: hidden;
-    background-color: #DEDCC7;
-
-    img {
-      width: 100%;
-      height: 100%;
-      // min-height: 190px;
-      max-height: 190px;
-      display: block;
-      object-fit: cover;
-    }
   }
 
   &__map-label {
@@ -355,55 +349,6 @@
 
   &__link:hover {
     color: #59664A;
-  }
-}
-
-
-/* LLAMADA A LA INSCRIPCIÓN */
-
-.home-cta {
-  padding: 45px 25px;
-  background-color: #59664A;
-  color: #F3EBDD;
-  text-align: center;
-
-  &__eyebrow {
-    color: #D6C5A5;
-    font-family: Arial, sans-serif;
-    font-size: 11px;
-    letter-spacing: 3px;
-  }
-
-  &__title {
-    margin: 15px 0;
-    font-family: Georgia, serif;
-    font-size: 32px;
-    font-weight: normal;
-    line-height: 1.15;
-  }
-
-  &__description {
-    max-width: 500px;
-    margin: 0 auto 25px;
-    font-family: Georgia, serif;
-    font-size: 15px;
-    line-height: 1.6;
-  }
-
-  &__button {
-    display: inline-block;
-    padding: 14px 22px;
-    background-color: #BC6944;
-    color: #FFFFFF;
-    font-family: Arial, sans-serif;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    text-decoration: none;
-  }
-
-  &__button:hover {
-    background-color: #965035;
   }
 }
 
@@ -479,8 +424,7 @@
     grid-template-columns: 1fr 1fr;
 
     &__map {
-      grid-column: 1 / -1;
-      min-height: 250px;
+      height: 50px;
     }
   }
 }
@@ -550,14 +494,6 @@
     &__map {
       grid-column: auto;
       min-height: 180px;
-    }
-  }
-
-  .home-cta {
-    padding: 40px 25px;
-
-    &__title {
-      font-size: 42px;
     }
   }
 }

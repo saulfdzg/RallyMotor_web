@@ -1,4 +1,4 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { VehiculosServices } from '../../vehiculosServices';
 
@@ -11,6 +11,8 @@ import { VehiculosServices } from '../../vehiculosServices';
 export class Vehiculos {
 
   private servicio = inject(VehiculosServices);
-  lista = computed(() => this.servicio.obtenerTodos());
+
+  categoriaSeleccionada = signal('');
+  lista = computed(() => this.servicio.obtenerTodos(this.categoriaSeleccionada() || undefined));
   
 }

@@ -84,6 +84,33 @@
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
+  &__filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 320px;
+  margin-bottom: 2rem;
+}
+
+&__filter-label {
+  color: #59664A;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+}
+
+&__filter-select {
+  padding: 0.85rem 1rem;
+  border: 1px solid #D6C5A5;
+  background-color: #FFFFFF;
+  color: #302B25;
+  font-family: 'Montserrat', sans-serif;
+
+  &:focus-visible {
+    outline: 2px solid #BC6944;
+    outline-offset: 3px;
+  }
+}
 }
 
 .vehicle-card {

@@ -1,1 +1,222 @@
-<p>registro works!</p>
+
+<main class="registration">
+
+  <section class="registration__intro">
+    <span class="registration__eyebrow">CLASSIC MOTOR CLUB</span>
+
+    <h1 class="registration__title">
+      Inscripción al Rally
+    </h1>
+
+    <p class="registration__description">
+      Forma parte de una jornada dedicada a la historia,
+      la elegancia y la pasión por los automóviles clásicos.
+    </p>
+  </section>
+
+  <section class="registration__content">
+
+    <form
+      class="registration__form"
+      [formGroup]="formulario"
+      (ngSubmit)="enviarFormulario()"
+      novalidate
+    >
+
+      <!-- DATOS DEL PARTICIPANTE -->
+
+      <fieldset class="registration__fieldset">
+
+        <legend class="registration__legend">
+          01. Datos del participante
+        </legend>
+
+        <div class="registration__field">
+          <label for="nombre">Nombre completo *</label>
+
+          <input
+            id="nombre"
+            type="text"
+            formControlName="nombre"
+            placeholder="Nombre y apellidos"
+          >
+
+          @if (formulario.controls.nombre.touched && formulario.controls.nombre.invalid) {
+            <span class="registration__error">
+              Introduce un nombre de al menos 3 caracteres.
+            </span>
+          }
+        </div>
+
+        <div class="registration__field">
+          <label for="email">Correo electrónico *</label>
+
+          <input
+            id="email"
+            type="email"
+            formControlName="email"
+            placeholder="ejemplo@correo.com"
+          >
+
+          @if (formulario.controls.email.touched && formulario.controls.email.invalid) {
+            <span class="registration__error">
+              Introduce un correo electrónico válido.
+            </span>
+          }
+        </div>
+
+        <div class="registration__field">
+          <label for="telefono">Teléfono *</label>
+
+          <input
+            id="telefono"
+            type="tel"
+            formControlName="telefono"
+            placeholder="123456789"
+          >
+
+          @if (formulario.controls.telefono.touched && formulario.controls.telefono.invalid) {
+            <span class="registration__error">
+              Introduce un teléfono de 9 cifras.
+            </span>
+          }
+        </div>
+
+        <div class="registration__field">
+          <label for="ciudad">Ciudad de procedencia *</label>
+
+          <input
+            id="ciudad"
+            type="text"
+            formControlName="ciudad"
+            placeholder="Tu ciudad"
+          >
+
+          @if (formulario.controls.ciudad.touched && formulario.controls.ciudad.invalid) {
+            <span class="registration__error">
+              Este campo es obligatorio.
+            </span>
+          }
+        </div>
+
+      </fieldset>
+
+      <!-- DATOS DEL VEHÍCULO -->
+
+      <fieldset class="registration__fieldset">
+
+        <legend class="registration__legend">
+          02. Datos del vehículo
+        </legend>
+
+        <div class="registration__field">
+          <label for="marca">Marca *</label>
+
+          <input
+            id="marca"
+            type="text"
+            formControlName="marca"
+            placeholder="Ej. Porsche"
+          >
+
+          @if (formulario.controls.marca.touched && formulario.controls.marca.invalid) {
+            <span class="registration__error">
+              Introduce la marca del vehículo.
+            </span>
+          }
+        </div>
+
+        <div class="registration__field">
+          <label for="modelo">Modelo *</label>
+
+          <input
+            id="modelo"
+            type="text"
+            formControlName="modelo"
+            placeholder="Ej. 911"
+          >
+
+          @if (formulario.controls.modelo.touched && formulario.controls.modelo.invalid) {
+            <span class="registration__error">
+              Introduce el modelo del vehículo.
+            </span>
+          }
+        </div>
+
+        <div class="registration__field">
+          <label for="ano">Año de fabricación *</label>
+
+          <input
+            id="ano"
+            type="number"
+            formControlName="ano"
+            placeholder="Ej. 1975"
+          >
+
+          @if (formulario.controls.ano.touched && formulario.controls.ano.invalid) {
+            <span class="registration__error">
+              Introduce un año válido entre 1900 y el año actual.
+            </span>
+          }
+        </div>
+
+        <div class="registration__field">
+          <label for="matricula">Matrícula *</label>
+
+          <input
+            id="matricula"
+            type="text"
+            formControlName="matricula"
+            placeholder="Matrícula del vehículo"
+          >
+
+          @if (formulario.controls.matricula.touched && formulario.controls.matricula.invalid) {
+            <span class="registration__error">
+              Introduce la matrícula del vehículo.
+            </span>
+          }
+        </div>
+
+        <div class="registration__field registration__field--full">
+          <label for="categoria">Categoría del vehículo *</label>
+
+          <select id="categoria" formControlName="categoria">
+            <option value="" disabled>Selecciona una categoría</option>
+            <option value="clasico">Clásico</option>
+            <option value="historico">Histórico</option>
+            <option value="deportivo">Deportivo clásico</option>
+            <option value="competicion">Competición</option>
+          </select>
+
+          @if (formulario.controls.categoria.touched && formulario.controls.categoria.invalid) {
+            <span class="registration__error">
+              Selecciona una categoría.
+            </span>
+          }
+        </div>
+
+      </fieldset>
+
+      <div class="registration__actions">
+        <p class="registration__required">
+          * Campos obligatorios
+        </p>
+
+        <button class="registration__button" type="submit">
+          Enviar inscripción
+        </button>
+      </div>
+
+      @if (enviado) {
+        <div class="registration__success" role="status">
+          ¡Inscripción completada correctamente!
+          Gracias por participar en Classic Motor.
+        </div>
+      }
+
+    </form>
+
+  </section>
+
+</main>
+

@@ -26,6 +26,23 @@
 
       <span class="vehicles__count">05 VEHÍCULOS</span>
     </div>
+    <div class="vehicles__filters">
+      <label for="categoria" class="vehicles__filter-label">
+        FILTRAR POR CATEGORÍA
+      </label>
+
+      <select
+        id="categoria"
+        class="vehicles__filter-select"
+        [value]="categoriaSeleccionada()"
+        (change)="categoriaSeleccionada.set($any($event.target).value)"
+      >
+        <option value="">Todas las categorías</option>
+        <option value="Deportivo">Deportivo</option>
+        <option value="Roadster">Roadster</option>
+        <option value="Gran Turismo">Gran Turismo</option>
+      </select>
+    </div>
 
     <!-- Tarjetas de vehículos -->
     <div class="vehicles__grid">
